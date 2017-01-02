@@ -1,1 +1,0 @@
-Deploy App is a set of tools to help developers to deploy your application.
